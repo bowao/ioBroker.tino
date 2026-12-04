@@ -98,6 +98,7 @@
         "readme": "https://github.com/bowao/ioBroker.tino/blob/master/README.md",
         "loglevel": "info",
         "mode": "daemon",
+        "declareUsedResources": true,
         "type": "hardware",
         "compact": true,
         "connectionType": "local",
